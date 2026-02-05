@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OQMS | Access Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-pattern"></div>
+    
+    <div class="login-container">
+        <div class="header">
+            <div class="logo-icon">Q</div>
+            <h1>OQMS</h1>
+            <p>Online Quiz Management System</p>
+        </div>
+
+        <div class="tab-group">
+            <button class="tab-btn active" onclick="showForm('signin')">Sign In</button>
+            <button class="tab-btn" onclick="showForm('signup')">Sign Up</button>
+        </div>
+
+        <form id="signin-form" class="auth-form active">
+            <div class="input-group">
+                <label>User ID</label>
+                <input type="text" placeholder="Enter username" required>
+            </div>
+            <div class="input-group">
+                <label>Password</label>
+                <input type="password" placeholder="••••••••" required>
+            </div>
+            <button type="submit" class="primary-btn">Initialize Login</button>
+        </form>
+
+        <form id="signup-form" class="auth-form">
+            <div class="input-group">
+                <label>Full Name</label>
+                <input type="text" placeholder="John Doe" required>
+            </div>
+            <div class="input-group">
+                <label>Username</label>
+                <input type="text" placeholder="Choose unique ID" required>
+            </div>
+            <div class="input-group">
+                <label>Assign Role</label>
+                <select required>
+                    <option value="" disabled selected>Select Role...</option>
+                    <option value="instructor">Instructor</option>
+                    <option value="student">Student</option>
+                </select>
+            </div>
+            <div class="input-group">
+                <label>New Password</label>
+                <input type="password" placeholder="Create password" required>
+            </div>
+            <button type="submit" class="primary-btn">Create Account</button>
+        </form>
+    </div>
+
+    <script>
+        function showForm(type) {
+            // Remove active classes
+            document.querySelectorAll('.auth-form, .tab-btn').forEach(el => el.classList.remove('active'));
+            
+            // Add active class to selected
+            if(type === 'signin') {
+                document.getElementById('signin-form').classList.add('active');
+                document.querySelectorAll('.tab-btn')[0].classList.add('active');
+            } else {
+                document.getElementById('signup-form').classList.add('active');
+                document.querySelectorAll('.tab-btn')[1].classList.add('active');
+            }
+        }
+    </script>
+</body>
+</html>
