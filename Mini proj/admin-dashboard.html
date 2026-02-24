@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OQMS Admin | Command Center</title>
+    <link rel="stylesheet" href="admin-style.css">
+</head>
+
+<body>
+    <div class="bg-pattern"></div>
+
+    <header class="admin-header">
+        <div class="header-left">
+            <div class="logo-group">
+                <div class="logo-icon">A</div>
+                <div class="brand-text">
+                    <h1>OQMS</h1>
+                    <span>Admin Control</span>
+                </div>
+            </div>
+
+            <div class="search-box">
+                <input type="text" placeholder="Search users or quizzes...">
+            </div>
+        </div>
+
+        <div class="header-right">
+            <div class="system-status">
+                <span class="status-dot pulse"></span>
+                <span class="status-text">Server: Online</span>
+            </div>
+
+            <nav class="admin-nav">
+                <a href="#" class="nav-link active">Users</a>
+                <a href="#" class="nav-link">Reports</a>
+                <a href="#" class="nav-link">Settings</a>
+            </nav>
+
+            <div class="admin-profile">
+                <div class="profile-info">
+                    <strong>Admin User</strong>
+                    <span>Root Access</span>
+                </div>
+                <a href="index.html" class="logout-icon-btn" title="Logout">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 21H5a2 2 0 01-2-2V5a2 2 0 012-2h4M16 17l5-5-5-5M21 12H9" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="stats-row">
+            <div class="admin-stat-card">
+                <span class="label">Total Users</span>
+                <span class="value">1,284</span>
+            </div>
+            <div class="admin-stat-card">
+                <span class="label">Active Quizzes</span>
+                <span class="value">450</span>
+            </div>
+            <div class="admin-stat-card">
+                <span class="label">Total Submissions</span>
+                <span class="value">8,920</span>
+            </div>
+            <div class="admin-stat-card">
+                <span class="label">Database</span>
+                <span class="value green">Connected</span>
+            </div>
+        </section>
+
+        <section class="management-section">
+            <div class="section-header">
+                <h2>User Management</h2>
+                <div class="action-group">
+                    <button class="btn-secondary">Export Data</button>
+                    <button class="btn-primary">+ Add New User</button>
+                </div>
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>User ID</th>
+                            <th>Name</th>
+                            <th>Email Address</th>
+                            <th>Role</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>#STU-1024</td>
+                            <td>James Wilson</td>
+                            <td>james.w@university.com</td>
+                            <td>Student</td>
+                            <td><span class="status active">Active</span></td>
+                            <td><button class="btn-manage">Edit</button></td>
+                        </tr>
+                        <tr>
+                            <td>#INS-502</td>
+                            <td>Dr. Sarah Connor</td>
+                            <td>s.connor@dept.edu</td>
+                            <td>Instructor</td>
+                            <td><span class="status active">Active</span></td>
+                            <td><button class="btn-manage">Edit</button></td>
+                        </tr>
+                        <tr>
+                            <td>#STU-1025</td>
+                            <td>Mark Miller</td>
+                            <td>m.miller@student.com</td>
+                            <td>Student</td>
+                            <td><span class="status pending">Pending</span></td>
+                            <td><button class="btn-manage">Edit</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+    <script src="js/admin.js"></script>
+</body>
+
+</html>

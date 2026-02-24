@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="student-style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OQMS | Student Dashboard</title>
+    <link rel="stylesheet" href="student-style.css">
+</head>
+
+<body>
+    <div class="bg-pattern"></div>
+
+    <nav class="top-nav">
+        <div class="nav-brand">
+            <div class="logo-icon">Q</div>
+            <span>OQMS</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#" class="active">My Dashboard</a></li>
+            <li><a href="#">All Quizzes</a></li>
+            <li><a href="#">Results</a></li>
+        </ul>
+        <div class="nav-user">
+            <span class="badge">Student</span>
+            <a href="index.html" class="logout-link">Logout</a>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section class="welcome-hero">
+            <div class="hero-text">
+                <h1>Hello, <span class="highlight">Alex James</span></h1>
+                <p>You have <strong>3 quizzes</strong> pending for this week.</p>
+            </div>
+            <div class="hero-stats">
+                <div class="mini-stat">
+                    <span class="label">Avg Score</span>
+                    <span class="value">88%</span>
+                </div>
+                <div class="mini-stat">
+                    <span class="label">Rank</span>
+                    <span class="value">#12</span>
+                </div>
+            </div>
+        </section>
+
+        <div class="dashboard-grid">
+
+            <section class="main-col">
+                <div class="section-header">
+                    <h2>Active Assessments</h2>
+                    <a href="#">View All</a>
+                </div>
+
+                <div class="quiz-card">
+                    <div class="quiz-details">
+                        <span class="category">Computer Science</span>
+                        <h3>Database Management Systems</h3>
+                        <p>60 Minutes • 40 Questions</p>
+                    </div>
+                    <button class="btn-start">Attempt Now</button>
+                </div>
+
+                <div class="quiz-card">
+                    <div class="quiz-details">
+                        <span class="category">Mathematics</span>
+                        <h3>Linear Algebra Quiz</h3>
+                        <p>30 Minutes • 15 Questions</p>
+                    </div>
+                    <button class="btn-start">Attempt Now</button>
+                </div>
+            </section>
+
+            <aside class="side-col">
+                <div class="section-header">
+                    <h2>Recent Scores</h2>
+                </div>
+                <div class="score-card">
+                    <div class="score-info">
+                        <strong>Python Basics</strong>
+                        <span>Jan 24, 2026</span>
+                    </div>
+                    <div class="score-circle">92%</div>
+                </div>
+                <div class="score-card">
+                    <div class="score-info">
+                        <strong>UI/UX Design</strong>
+                        <span>Jan 20, 2026</span>
+                    </div>
+                    <div class="score-circle">78%</div>
+                </div>
+            </aside>
+        </div>
+    </main>
+    <script src="../js/student.js"></script>
+</body>
+
+</html>

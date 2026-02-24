@@ -1,0 +1,72 @@
+/* Sidebar/Nav colors inherited from instructor-style.css */
+
+.editor-grid {
+    display: grid;
+    grid-template-columns: 350px 1fr;
+    gap: 30px;
+    align-items: start;
+}
+
+.config-panel, .question-builder {
+    background: rgba(30, 41, 59, 0.4);
+    padding: 30px;
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,0.05);
+}
+
+h2 { font-size: 1.2rem; margin-bottom: 20px; color: #10b981; }
+
+.input-group { margin-bottom: 20px; }
+label { display: block; font-size: 0.8rem; color: #94a3b8; margin-bottom: 8px; text-transform: uppercase; }
+
+input[type="text"], input[type="number"], textarea {
+    width: 100%;
+    padding: 12px;
+    background: rgba(15, 23, 42, 0.6);
+    border: 1px solid #334155;
+    border-radius: 8px;
+    color: white;
+}
+
+.input-row { display: flex; gap: 15px; }
+
+/* Question Block */
+.builder-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+.btn-add-q { background: #10b981; color: #0f172a; border: none; padding: 8px 15px; border-radius: 6px; font-weight: bold; cursor: pointer; }
+
+.q-block {
+    background: rgba(15, 23, 42, 0.4);
+    padding: 20px;
+    border-radius: 12px;
+    border-left: 4px solid #10b981;
+    margin-bottom: 20px;
+}
+
+.q-header { display: flex; justify-content: space-between; margin-bottom: 15px; font-weight: bold; color: #94a3b8; }
+.btn-delete { background: none; border: none; color: #ef4444; font-size: 1.5rem; cursor: pointer; }
+
+.q-input { margin-bottom: 20px; font-size: 1.1rem; }
+
+.options-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.opt-input {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.opt-input input[type="radio"] { accent-color: #10b981; width: 18px; height: 18px; }
+
+.btn-save {
+    background: #10b981;
+    color: #0f172a;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}

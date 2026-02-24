@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OQMS | Instructor Portal</title>
+    <link rel="stylesheet" href="instructor-style.css">
+</head>
+
+<body>
+    <div class="bg-pattern"></div>
+
+    <nav class="top-nav">
+        <div class="nav-brand">
+            <div class="logo-icon">Q</div>
+            <span>OQMS Instructor</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#">Overview</a></li>
+            <li><a href="#">Question Bank</a></li>
+            <li><a href="#">Student Results</a></li>
+            <li><a href="#" class="active">Achievements</a></li>
+        </ul>
+        <div class="nav-user">
+            <span class="badge">Faculty</span>
+            <a href="index.html" class="logout-link">Logout</a>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section class="welcome-hero">
+            <div class="hero-text">
+                <h1>Hall of <span class="highlight">Fame</span></h1>
+                <p>Monitor student milestones and celebrate high-performing scholars.</p>
+            </div>
+            <button class="btn-create" onclick="window.location.href='create-quiz.html'">+ Create New Quiz</button>
+        </section>
+
+        <div class="instructor-actions">
+            <div class="action-card">
+                <div class="icon">📁</div>
+                <div class="info">
+                    <h4>Question Bank</h4>
+                    <p>124 Saved MCQs</p>
+                </div>
+            </div>
+            <div class="action-card highlight-green">
+                <div class="icon">🔔</div>
+                <div class="info">
+                    <h4>Ungraded</h4>
+                    <p>8 Submissions</p>
+                </div>
+            </div>
+            <div class="action-card">
+                <div class="icon">📊</div>
+                <div class="info">
+                    <h4>Global Avg</h4>
+                    <p>78% Score</p>
+                </div>
+            </div>
+        </div>
+
+        <section class="achievements-container">
+            <div class="section-header">
+                <h2>Student Achievements</h2>
+                <a href="#">View All Badges</a>
+            </div>
+
+            <div class="achievement-grid">
+                <div class="achievement-card">
+                    <div class="badge-icon gold">🏆</div>
+                    <div class="ach-details">
+                        <h3>Perfect Century</h3>
+                        <p><strong>Student:</strong> Rahul Sharma</p>
+                        <span>Scored 100% in 5 consecutive quizzes.</span>
+                    </div>
+                </div>
+
+                <div class="achievement-card">
+                    <div class="badge-icon silver">⚡</div>
+                    <div class="ach-details">
+                        <h3>Speed Demon</h3>
+                        <p><strong>Student:</strong> Priya Patel</p>
+                        <span>Finished the OS Midterm in under 10 minutes.</span>
+                    </div>
+                </div>
+
+                <div class="achievement-card">
+                    <div class="badge-icon bronze">🔥</div>
+                    <div class="ach-details">
+                        <h3>Consistency King</h3>
+                        <p><strong>Student:</strong> Amit Verma</p>
+                        <span>Maintained an 85% average for 3 months.</span>
+                    </div>
+                </div>
+
+                <div class="achievement-card">
+                    <div class="badge-icon purple">🧠</div>
+                    <div class="ach-details">
+                        <h3>The Specialist</h3>
+                        <p><strong>Student:</strong> Sneha Reddy</p>
+                        <span>Highest score in the advanced SQL module.</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="js/instructor.js"></script>
+</body>
+
+</html>
